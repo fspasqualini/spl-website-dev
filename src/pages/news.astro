@@ -1,4 +1,5 @@
 ---
+import FeaturedNewsCard from "../components/FeaturedNewsCard.astro";
 import NewsEntryRow from "../components/NewsEntryRow.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import {
@@ -6,17 +7,15 @@ import {
   categoryLabels,
   entriesByYear,
   featuredNews,
-  formatNewsDate,
   newsCategories,
   recentNews,
 } from "../data/news";
-import { getImageDimensions, withBase } from "../data/site";
+import { withBase } from "../data/site";
 
 const chronologicalRecent = recentNews.filter((entry) => entry.id !== featuredNews.id);
 const recentCategories = newsCategories.filter((category) =>
   recentNews.some((entry) => entry.category === category),
 );
-const featuredYear = featuredNews.date.slice(0, 4);
 ---
 
 <BaseLayout
@@ -54,36 +53,11 @@ const featuredYear = featuredNews.date.slice(0, 4);
   </section>
 
   <div class="news-recent" id="recent-news">
-    <article
-      class:list={["featured-news", featuredNews.imageLayout === "landscape" && "featured-news-landscape"]}
-      data-news-entry
-      data-category={featuredNews.category}
-    >
-      <figure>
-        <img
-          src={withBase(featuredNews.image!.src)}
-          alt={featuredNews.image!.alt}
-          width={getImageDimensions(featuredNews.image!.src)?.width}
-          height={getImageDimensions(featuredNews.image!.src)?.height}
-          decoding="async"
-        />
-      </figure>
-      <div class="featured-news-copy">
-        <div class="featured-news-meta">
-          <span class="news-category">{categoryLabels[featuredNews.category]}</span>
-          <time datetime={featuredNews.date}>{formatNewsDate(featuredNews)}</time>
-        </div>
-        <h2><a href={withBase(`/news/${featuredYear}/#${featuredNews.id}`)}>{featuredNews.title}</a></h2>
-        <p>{featuredNews.blurb}</p>
-        <div class="archive-story-actions">
-          {featuredNews.links?.map((link) => (
-            <a href={link.href} aria-label={`${link.label} (external site)`}>
-              {link.label}<span aria-hidden="true"> ↗</span>
-            </a>
-          ))}
-        </div>
-      </div>
-    </article>
+    <FeaturedNewsCard
+      entry={featuredNews}
+      showAnchor
+      titleHref={withBase(`/news/#${featuredNews.id}`)}
+    />
 
     <section class="latest-news-section" aria-labelledby="latest-news-heading">
       <div class="latest-news-heading">

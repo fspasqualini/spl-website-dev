@@ -45,7 +45,7 @@ import { categoryLabels, formatNewsDate, homepageNews } from "../data/news";
                 <time class="news-date" datetime={entry.date}>{formatNewsDate(entry)}</time>
               </div>
               <h3>
-                <a href={withBase(`/news/${entry.date.slice(0, 4)}/#${entry.id}`)}>{entry.title}</a>
+                <a href={withBase(entry.image || entry.featured ? `/news/#${entry.id}` : `/news/${entry.date.slice(0, 4)}/#${entry.id}`)}>{entry.title}</a>
               </h3>
               <p>{entry.blurb}</p>
             </div>

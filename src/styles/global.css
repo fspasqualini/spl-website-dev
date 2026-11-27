@@ -2216,6 +2216,11 @@ a.stat:focus-visible {
   padding: 20px clamp(18px, 4vw, 54px) clamp(60px, 8vw, 100px);
 }
 
+.year-page-list .featured-news {
+  margin-top: 12px;
+  margin-bottom: 36px;
+}
+
 .archive-search-form {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;

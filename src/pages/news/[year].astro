@@ -1,4 +1,5 @@
 ---
+import FeaturedNewsCard from "../../components/FeaturedNewsCard.astro";
 import NewsEntryRow from "../../components/NewsEntryRow.astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { archiveYears, entriesByYear } from "../../data/news";
@@ -34,7 +35,13 @@ const entries = entriesByYear[year!];
   </section>
   <section class="year-page-list">
     <div class="container archive-story-list">
-      {entries.map((entry) => <NewsEntryRow entry={entry} showAnchor />)}
+      {entries.map((entry) =>
+        entry.image ? (
+          <FeaturedNewsCard entry={entry} showAnchor />
+        ) : (
+          <NewsEntryRow entry={entry} showAnchor />
+        )
+      )}
     </div>
   </section>
 </BaseLayout>

@@ -1,0 +1,47 @@
+---
+import type { NewsEntry } from "../data/news";
+import { categoryLabels, formatNewsDate } from "../data/news";
+import { getImageDimensions, withBase } from "../data/site";
+
+interface Props {
+  entry: NewsEntry;
+  showAnchor?: boolean;
+  titleHref?: string;
+}
+
+const { entry, showAnchor = false, titleHref } = Astro.props;
+const year = entry.date.slice(0, 4);
+const href = titleHref ?? withBase(`/news/${year}/#${entry.id}`);
+---
+
+<article
+  class:list={["featured-news", entry.imageLayout === "landscape" && "featured-news-landscape"]}
+  id={showAnchor ? entry.id : undefined}
+  data-news-entry
+  data-category={entry.category}
+>
+  <figure>
+    <img
+      src={withBase(entry.image!.src)}
+      alt={entry.image!.alt}
+      width={getImageDimensions(entry.image!.src)?.width}
+      height={getImageDimensions(entry.image!.src)?.height}
+      decoding="async"
+    />
+  </figure>
+  <div class="featured-news-copy">
+    <div class="featured-news-meta">
+      <span class="news-category">{categoryLabels[entry.category]}</span>
+      <time datetime={entry.date}>{formatNewsDate(entry)}</time>
+    </div>
+    <h2><a href={href}>{entry.title}</a></h2>
+    <p>{entry.blurb}</p>
+    <div class="archive-story-actions">
+      {entry.links?.map((link) => (
+        <a href={link.href} aria-label={`${link.label} (external site)`}>
+          {link.label}<span aria-hidden="true"> ↗</span>
+        </a>
+      ))}
+    </div>
+  </div>
+</article>
