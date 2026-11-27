@@ -71,7 +71,9 @@ export const newsArchive: NewsEntry[] = [
     "image": {
       "src": "/assets/news/quirinale-white-book-2026-11-27.jpg",
       "alt": "President Sergio Mattarella with the White Book delegation at the Quirinale"
-    }
+    },
+    "homepage": true,
+    "homepageOrder": 2
   },
   {
     "id": "2026-outside-in-inside-out-mechanobiology-review",
@@ -162,9 +164,7 @@ export const newsArchive: NewsEntry[] = [
       "ERC in Italy",
       "Frontier research"
     ],
-    "order": 1006,
-    "homepage": true,
-    "homepageOrder": 2
+    "order": 1006
   },
   {
     "id": "2026-engineering-toolkits-high-content-phenotyping-review",
