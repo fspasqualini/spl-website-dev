@@ -73,7 +73,7 @@ export const newsArchive: NewsEntry[] = [
       "alt": "President Sergio Mattarella with the White Book delegation at the Quirinale"
     },
     "homepage": true,
-    "homepageOrder": 2
+    "homepageOrder": 1
   },
   {
     "id": "2026-outside-in-inside-out-mechanobiology-review",
@@ -117,7 +117,7 @@ export const newsArchive: NewsEntry[] = [
     "topics": ["LigHTS", "Hydrogels", "High-throughput screening"],
     "order": 1008,
     "homepage": true,
-    "homepageOrder": 1
+    "homepageOrder": 2
   },
   {
     "id": "2026-bruker-online-organoid-summit",
