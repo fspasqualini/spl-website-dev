@@ -29,6 +29,7 @@ export const brand = {
 
 const imageDimensionMap: Record<string, { width: number; height: number }> = {
   "/assets/scraped/005-LOGO_SPL.png": { width: 600, height: 252 },
+  "/assets/news/quirinale-white-book-2026-11-27.jpg": { width: 1784, height: 1199 },
   "/assets/news/eloisa-melissa-phd-defense-2026.jpg": { width: 1600, height: 1200 },
   "/assets/scraped/012-_edited_edited_edited.png": { width: 310, height: 322 },
   "/assets/scraped/013-all-optical_edited.jpg": { width: 310, height: 322 },

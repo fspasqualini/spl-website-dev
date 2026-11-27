@@ -39,6 +39,38 @@ export const categoryLabels: Record<NewsCategory, string> = {
 
 export const newsArchive: NewsEntry[] = [
   {
+    "id": "2026-white-book-biomedical-research-mattarella",
+    "date": "2026-11-27",
+    "datePrecision": "month",
+    "category": "events",
+    "title": "White Book on biomedical research presented to President Mattarella",
+    "blurb": "Francesco was part of the working group behind the Ministry of University and Research's White Book on research and innovation in biomedical sciences and technologies, which was presented in two stages on the same day: first at the Quirinale to President Sergio Mattarella, with Senate Vice President Maria Domenica Castellone, Minister of University and Research Anna Maria Bernini and Minister of Health Orazio Schillaci, and then to the research community at the Accademia Nazionale dei Lincei.",
+    "links": [
+      {
+        "label": "White Book",
+        "href": "https://www.mur.gov.it/it/libro-bianco-la-ricerca-e-innovazione-nelle-scienze-e-tecnologie-biomediche"
+      },
+      {
+        "label": "Quirinale",
+        "href": "https://www.quirinale.it/it/foto/incontro-maria-domenica-castellone-vice-presidente-senato-repubblica-per-presentazione-libro-bianco-ricerca-unitamente-delegazione"
+      }
+    ],
+    "people": [
+      "Francesco S. Pasqualini"
+    ],
+    "topics": [
+      "White Book",
+      "Biomedical research",
+      "Research advocacy"
+    ],
+    "order": 1010,
+    "featured": true,
+    "image": {
+      "src": "/assets/news/quirinale-white-book-2026-11-27.jpg",
+      "alt": "President Sergio Mattarella with the White Book delegation at the Quirinale"
+    }
+  },
+  {
     "id": "2026-outside-in-inside-out-mechanobiology-review",
     "date": "2026-10-21",
     "datePrecision": "day",
@@ -298,12 +330,7 @@ export const newsArchive: NewsEntry[] = [
       "Melissa Pezzotti",
       "Eloisa Torchia"
     ],
-    "order": 999,
-    "featured": true,
-    "image": {
-      "src": "/assets/news/eloisa-melissa-phd-defense-2026.jpg",
-      "alt": "Eloisa Torchia and Melissa Pezzotti at their PhD defense celebration"
-    }
+    "order": 999
   },
   {
     "id": "2026-francesco-discusses-ai-in-research-at-the-university-of-pavia",
