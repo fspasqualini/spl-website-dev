@@ -41,7 +41,7 @@ const landing = await readFile(new URL("../dist/news/index.html", import.meta.ur
 const archive = await readFile(new URL("../dist/news/archive/index.html", import.meta.url), "utf8");
 
 assert.equal((homepage.match(/class="news-rail-item/g) ?? []).length, 5);
-assert.equal((landing.match(/class="featured-news"/g) ?? []).length, 1);
+assert.equal((landing.match(/class="featured-news(?:\s[^"]*)?"/g) ?? []).length, 1);
 assert.equal((landing.match(/class="archive-story"/g) ?? []).length, 17);
 assert.ok(archive.includes("news-search-index"));
 assert.ok(!archive.includes("Internal evidence") && !archive.includes("Status/category"));

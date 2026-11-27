@@ -27,6 +27,8 @@ export type NewsEntry = {
   /** Optional position among pinned items (1 = top). Unordered pins follow, newest first. */
   homepageOrder?: number;
   image?: { src: string; alt: string };
+  /** Stack a full-width, uncropped photo above the featured-card copy. */
+  imageLayout?: "landscape";
 };
 
 export const categoryLabels: Record<NewsCategory, string> = {
@@ -65,6 +67,7 @@ export const newsArchive: NewsEntry[] = [
     ],
     "order": 1010,
     "featured": true,
+    "imageLayout": "landscape",
     "image": {
       "src": "/assets/news/quirinale-white-book-2026-11-27.jpg",
       "alt": "President Sergio Mattarella with the White Book delegation at the Quirinale"

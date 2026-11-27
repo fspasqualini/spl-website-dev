@@ -54,7 +54,11 @@ const featuredYear = featuredNews.date.slice(0, 4);
   </section>
 
   <div class="news-recent" id="recent-news">
-    <article class="featured-news" data-news-entry data-category={featuredNews.category}>
+    <article
+      class:list={["featured-news", featuredNews.imageLayout === "landscape" && "featured-news-landscape"]}
+      data-news-entry
+      data-category={featuredNews.category}
+    >
       <figure>
         <img
           src={withBase(featuredNews.image!.src)}
