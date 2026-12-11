@@ -41,6 +41,31 @@ export const categoryLabels: Record<NewsCategory, string> = {
 
 export const newsArchive: NewsEntry[] = [
   {
+    "id": "2026-crestoptics-cell-cycle-aware-live-imaging",
+    "date": "2026-12-10",
+    "datePrecision": "month",
+    "category": "research",
+    "title": "CrestOptics features SPL's cell-cycle-aware live imaging",
+    "blurb": "CrestOptics published an interview with Francesco S. Pasqualini and Melissa Pezzotti on how SPL combines cell-cycle reporters, spinning-disk confocal imaging and computational analysis to follow living cells, from single cells to 3D cardiac organoids.",
+    "links": [
+      {
+        "label": "Read the interview",
+        "href": "https://crestoptics.com/from-single-cells-to-3d-organoids-cell-cycle-aware-live-imaging-at-the-synthetic-physiology-lab-pavia/"
+      }
+    ],
+    "people": [
+      "Francesco S. Pasqualini",
+      "Melissa Pezzotti"
+    ],
+    "topics": [
+      "Cell-cycle-aware live imaging",
+      "Live-cell imaging",
+      "Cardiac organoids",
+      "CrestOptics"
+    ],
+    "order": 1011
+  },
+  {
     "id": "2026-white-book-biomedical-research-mattarella",
     "date": "2026-11-27",
     "datePrecision": "month",
